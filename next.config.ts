@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/manifesto", destination: "/about/", permanent: true },
       { source: "/projects", destination: "/products/", permanent: true },
+      { source: "/products/backcheck/privacy", destination: "/products/turnmirror/privacy/", permanent: true },
     ];
   },
   async headers() {
